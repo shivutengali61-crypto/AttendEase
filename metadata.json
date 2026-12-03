@@ -1,0 +1,8 @@
+{
+  "name": "AttendEase – Smart Student Attendance Management System",
+  "description": "A university-grade student attendance management dashboard with subject and attendance CRUD, automatic 75% eligibility calculation, multi-period reports with CSV export, interactive calendar, and persistent Local Storage.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
