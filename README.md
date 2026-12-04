@@ -201,3 +201,6 @@ npm run dev
 
 ## 13. License
 This project is licensed under the **MIT License**. You are free to use, modify, and distribute this project for academic and personal portfolio purposes with attribution.
+
+## Git Workflow Demo
+Updated using Google Antigravity.
