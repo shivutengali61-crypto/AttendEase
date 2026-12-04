@@ -473,6 +473,35 @@ export default function AttendEaseApp() {
             </motion.div>
           </AnimatePresence>
         </main>
+
+        {/* Dashboard Footer */}
+        <footer
+          aria-label="Dashboard Footer"
+          className="mt-auto border-t border-slate-200 bg-white dark:border-slate-800 dark:bg-slate-900"
+        >
+          <div className="mx-auto flex w-full max-w-7xl flex-col gap-2.5 px-4 py-4 sm:flex-row sm:flex-wrap sm:items-center sm:justify-between sm:px-6 lg:px-8">
+            <div className="flex flex-wrap items-center gap-2 text-xs sm:text-sm">
+              <span className="font-display font-bold text-slate-900 dark:text-slate-100">
+                AttendEase
+              </span>
+              <span
+                className="text-slate-300 dark:text-slate-700"
+                aria-hidden="true"
+              >
+                ·
+              </span>
+              <span className="text-slate-500 dark:text-slate-400">
+                Smart Student Attendance Management System
+              </span>
+              <span className="inline-flex items-center rounded-md border border-indigo-200 bg-indigo-50 px-2 py-0.5 font-mono text-xs font-medium text-indigo-700 dark:border-indigo-900/60 dark:bg-indigo-950/40 dark:text-indigo-300">
+                v1.1.0
+              </span>
+            </div>
+            <p className="text-xs text-slate-500 dark:text-slate-400">
+              &copy; 2026 AttendEase. All rights reserved.
+            </p>
+          </div>
+        </footer>
       </div>
 
       {/* Live Action Notification Toast */}
